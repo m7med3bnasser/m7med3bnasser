@@ -17,10 +17,12 @@
 - 🌱 I'm currently practicing **problem solving**
 - ✅ I finished **CCNA**, and I'm studying **AWS Cloud** now
 - 📫 How to reach me **mohamedabdelnassergit01@gmail.com**
+- 📞 Call or WhatsApp me **+20 121 155 6757**
 
 <h3 align="left">Connect with me:</h3>
 <p align="left">
 <a href="https://www.linkedin.com/in/mohamed-abdelnasser-a27599255" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
+<a href="https://wa.me/201211556757" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="whatsapp" height="30" width="40" /></a>
 <a href="https://fb.com/mohamed abdelnasser" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/facebook.svg" alt="facebook" height="30" width="40" /></a>
 </p>
 
