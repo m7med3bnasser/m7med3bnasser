@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A56DB,100:06B6D4&height=200&section=header&text=Mohamed%20Abdelnasser&fontSize=46&fontColor=ffffff&fontAlignY=38&desc=Flutter%20%7C%20Web%20%7C%20Firebase%20%26%20Supabase&descAlignY=58&descSize=18&animation=fadeIn" width="100%"/>
+<img src="https://capsule-render.vercel.app/api?type=waving&color=0:1A56DB,100:06B6D4&height=200&section=header&text=Mohamed%20Abdelnasser&fontSize=46&fontColor=ffffff&fontAlignY=38&animation=fadeIn" width="100%"/>
 
 </div>
 
@@ -80,11 +80,3 @@ A village-services directory for my own village: every shop, workshop, clinic an
 <a href="https://www.linkedin.com/in/mohamed-abdelnasser-a27599255" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="linkedin" height="30" width="40" /></a>
 <a href="https://wa.me/201211556757" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/whatsapp.svg" alt="whatsapp" height="30" width="40" /></a>
 </p>
-
-<h3 align="left">GitHub Stats:</h3>
-<div align="center">
-
-<img src="https://github-readme-stats.vercel.app/api?username=m7med3bnasser&show_icons=true&theme=tokyonight&hide_border=true" alt="GitHub stats" height="165"/>
-<img src="https://github-readme-stats.vercel.app/api/top-langs/?username=m7med3bnasser&layout=compact&theme=tokyonight&hide_border=true" alt="Top languages" height="165"/>
-
-</div>
